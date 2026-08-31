@@ -1,32 +1,35 @@
 # MPO Annual Obligation Reports
-This repository act as the **Standard Operating Procedure** for creating the **MPO Annual Obligation Report.**
 
-The report has mainly two parts:
-1. Obligated Projects Identification
-2. Obligated Projects Documentation  
+This repository serves as the **Standard Operating Procedure (SOP)** for creating **MPO Annual Obligation Reports**.
 
-This repo host all the tools and resources to preform the MPOs Annual Obligation Reports for both Rogue Valley & Middle Rogue MPOs.
+The report consists of two main components:
 
+1. Obligated Project Identification
+2. Obligated Project Documentation
 
-### Tools Included 🔧
-- Python script: this script will generate a summarized excel sheet for regional MPOs that are used in "Obligated Projects Identification" part.
-- Document Template: the template to be used for the final report.
+This repository contains all the tools and resources required to prepare MPO Annual Obligation Reports for both the Rogue Valley MPO and the Middle Rogue MPO.
 
+## Tools Included 🔧
 
-### Project Dependences ⇅
-- ODOT State Project Obligation Excel Table.
+- **Python Script:** Generates a summarized Excel workbook for regional MPOs to support the **Obligated Project Identification** portion of the report.
+- **Document Template:** The template used for producing the final report.
 
+## Project Dependencies ⇅
+
+- ODOT State Project Obligations Excel Workbook.
 
 ## Wiki Page 📖
-The Wiki  Page service as the Standard Operating Procedur for running the script and creating the MPO Annual Obligation Report.
+
+The Wiki page serves as the **Standard Operating Procedure** for running the script and creating MPO Annual Obligation Reports.
 
 ## Metadata 📄
-- Author: Planning Deprt. @ RVCOG.
-- Created: 11/11/2024
-- Updated: Check Commit history on GitHub.
-- Version: Check Releases history on GitHub.
 
+- **Credit:** Planning Department, RVCOG.
+- **Created:** 11/11/2024
+- **Updated:** See commit history on GitHub.
+- **Version:** See release history on GitHub.
 
 ## Additional Information 💬
-For additional information, please write to gisadmin@rvcog.org or contact repo owner.
+
+For additional information, please contact **gisadmin@rvcog.org** or the repository owner.
 
