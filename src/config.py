@@ -60,10 +60,6 @@ class ProjectConfig:
     ):
 
         self.create_folder_temp(year=year, folder_dir=folder_dir)
-
-        self.copy_data(
-            year=year,
-            destination=folder_dir
-        )
+        self.copy_data(year=year, destination=folder_dir)
 
         print("Project configuration is complete...")

@@ -1,6 +1,5 @@
-import settings
 from src.config import ProjectConfig
-
+from src.data_loader import DataLoader
 
 def main():
     try:
@@ -8,6 +7,15 @@ def main():
         project = ProjectConfig()
         project.configProject()
         
+        # load data
+        loader = DataLoader()
+        print(loader.source)
+
+        # analysis data
+        
+        # export data
+
+
     except:
         raise ValueError
 
