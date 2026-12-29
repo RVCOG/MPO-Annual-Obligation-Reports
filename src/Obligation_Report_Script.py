@@ -10,10 +10,6 @@
 #
 # Version:      20241111-001
 #
-# GISPD.com PROPRIETARY AND CONFIDENTIAL
-# Unpublished material - all rights reserved under the
-# Copyright Laws of the United States.
-#
 #
 # For additional information, please write to gisadmin@rvcog.org.
 # -------------------------------------------------------------------------------
