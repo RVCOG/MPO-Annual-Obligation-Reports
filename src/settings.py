@@ -1,5 +1,7 @@
 # //src/settings.py
 
+from utils import concat_with_seperator
+
 from pathlib import Path
 
 # Reporting year
@@ -23,7 +25,9 @@ OUTPUT_DIRECTORIES = {
 }
 
 
-# --- /data_loader.py --- 
+# -------------------------
+#     /data_loader.py 
+# -------------------------
 # setting columns data types
 col_dtype = {
     'Project Number': 'string',
@@ -34,14 +38,42 @@ col_dtype = {
     'Urbanized Area Description':'string'
         }
 
-
 # required columns for obligation report
-req_col = ['Project Number', 'Recipient Project Number', 'Project Title', 'Project Description',
-                'Improvement Type Description','FY Obligations Amount', 'FMIS Transaction Date',
-                'Urbanized Area Description']
+req_col = ['Project Number', 'Recipient Project Number', 
+           'Project Title', 'Project Description',
+           'Improvement Type Description','FY Obligations Amount', 
+           'FMIS Transaction Date', 'Urbanized Area Description'
+           ]
 
 # column name used to filter the report
 filter_col = 'Urbanized Area Description'
 
 # column values used to filter the report
 filter_value = ['Grants Pass, OR', 'Medford, OR']
+
+
+# -------------------------
+#     /analysis.py 
+# -------------------------
+
+# Column Configuration
+obligation_amount_col = "FY Obligations Amount"
+sort_by_col = "Urbanized Area Description"
+group_by_col = "Project Number"
+mpo_col = "Urbanized Area Description"
+
+
+# Aggregation Configuration
+aggregation_rules = {
+    "Recipient Project Number": "first",
+    "Project Title": "first",
+    "Improvement Type Description": concat_with_seperator,
+    "FY Obligations Amount": "sum",
+    "Urbanized Area Description": "first"
+}
+
+# MPO Configuration
+mpo_names = {
+    'mrmpo': "Grants Pass, OR",
+    'rvmpo': "Medford, OR"
+}

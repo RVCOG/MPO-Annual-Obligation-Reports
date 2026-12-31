@@ -33,7 +33,6 @@ class DataLoader:
         self.filter_value = filter_value
 
 
-
     def load_data(self,
                   index_col = None
                   ) -> pd.DataFrame:

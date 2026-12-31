@@ -53,6 +53,7 @@ class ProjectConfig:
             # Copy data
             shutil.copy2(source, target)
 
+    # run class methods
     def configProject(
         self,
         year: str = REPORT_YEAR,
