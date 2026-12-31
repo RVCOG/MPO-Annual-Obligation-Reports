@@ -1,12 +1,19 @@
+from src.settings import (
+    REPORT_YEAR,
+    OUTPUT_DIRECTORIES,
+    excel_format
+)
+
 from src.config import ProjectConfig
 from src.data_loader import DataLoader
 from src.analysis import ObligationReports
+from src.export import ExportReports
 
 def main():
     try:
         # config project settings
         project = ProjectConfig()
-        project.configProject()
+        project_dir = project.configProject()
         
         # load data
         loader = DataLoader()
@@ -19,7 +26,15 @@ def main():
 
 
         # export data
-
+        export = ExportReports()
+        output = export.write_excel_report(
+            report_year=REPORT_YEAR,
+            excel_format=excel_format,
+            obligation_report=oblig_report,
+            deobligation_report=deoblig_report,
+            rvmpo_report=rvmpo_report,
+            mrmpo_report=mrmpo_report
+        )
 
     except:
         raise ValueError

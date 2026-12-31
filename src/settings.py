@@ -20,8 +20,8 @@ MPO_DIRECTORIES = {
 
 # output directories
 OUTPUT_DIRECTORIES = {
-    "MRMPO": Path(fr"MRMPO-FLD-PATH\{REPORT_YEAR}\Draft\FFY-{REPORT_YEAR}-Obligation-Report-Processed"),
-    "RVMPO": Path(fr"RVMPO-FLD-PATH\{REPORT_YEAR}\Draft\FFY-{REPORT_YEAR}-Obligation-Report-Processed")
+    "MRMPO": Path(fr"F:\TR\MPOs\A1_Middle Rogue\Annual Listing\{REPORT_YEAR}\Draft\FFY-{REPORT_YEAR}-Obligation-Report-Processed.xlsx"),
+    "RVMPO": Path(fr"F:\TR\MPOs\A2_Rogue Valley MPO\MTIP\Annual Listing\{REPORT_YEAR}\Draft\FFY-{REPORT_YEAR}-Obligation-Report-Processed.xlsx")
 }
 
 
@@ -77,3 +77,9 @@ mpo_names = {
     'mrmpo': "Grants Pass, OR",
     'rvmpo': "Medford, OR"
 }
+
+
+# -------------------------
+#     /export.py 
+# -------------------------
+excel_format = '.xlsx'
